@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Technical Documentation Page</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+    <nav id="navbar">
+        <header>CSS Box Model Guide</header>
+        <a class="nav-link" href="#Content_Area">Content Area</a>
+        <a class="nav-link" href="#Padding_Area">Padding Area</a>
+        <a class="nav-link" href="#Border_Area">Border Area</a>
+        <a class="nav-link" href="#Margin_Area">Margin Area</a>
+        <a class="nav-link" href="#Box_Sizing">Box Sizing</a>
+    </nav>
+
+    <main id="main-doc">
+            <section class="main-section" id="Content_Area">
+                <header>Content Area</header>
+                <p>The content area holds the actual content of the element, such as text, an image, or a video.</p>
+                <p>Its size is defined by the width and height properties. This applies when the box-sizing property is set to content-box, which is the default value.</p>
+                <code>width: 300px;</code>
+            </section>
+            <section class="main-section"  id="Padding_Area">
+                <header>Padding Area</header>
+                <p>The padding area extends the content area to include the element's padding.</p>
+                <p>Its size is determined by the padding-top, padding-right, padding-bottom, and padding-left properties, or by the shorthand padding property.</p>
+                <code>padding: 10px 20px;</code>
+             <ul>
+                <li>padding top</li>
+                <li>padding-right</li>
+                <li>padding bottom</li>
+                <li>padding-left</li>
+             </ul>
+            </section>
+            <section class="main-section"  id="Border_Area">
+                <header>Border Area</header>
+                <p>The border area extends the padding area to include the element's borders.</p>
+                <p>Its thickness is set by the border-width property, or the border shorthand. By default, a background-color or background-image extends all the way to the outer edge of the border, known as the border edge.</p>
+                <code>border: 2px solid black;</code>
+                <ul>
+                <li>border-width</li>
+                <li>border-style</li>
+                <li>border-color.</li>
+             </ul>
+            </section>
+            <section class="main-section"  id="Margin_Area">
+                <header>Margin Area</header>
+                <p>The margin area extends the border area to include an empty space that separates the element from its neighbors.</p>
+                <p>When margin collapse occurs, two adjacent margins share the space between them instead of adding up, so the margin area isn't always clearly defined.</p>
+                <code>margin: auto;</code>
+                <ul>
+                <li>margin-top</li>
+                <li>margin-right</li>
+                <li>margin-bottom</li>
+                <li>margin-left</li>
+             </ul>
+            </section>
+            <section class="main-section"  id="Box_Sizing">
+                <header>Box Sizing</header>
+                <p>By default, the box-sizing property is set to content-box. This means the width and height you define only apply to the content, while padding and border are added on top, making the final box bigger than expected.</p>
+                <p>Setting box-sizing to border-box makes the width and height you define include the padding and border. This way the box's final size stays exactly what you set, no matter how much padding or border you add.</p>
+                <code>box-sizing: border-box;</code>
+                 <ul>
+                <li>content-box</li>
+                <li>border-box</li>
+             </ul>
+            </section>
+        </main>
+  </body>
+</html>
